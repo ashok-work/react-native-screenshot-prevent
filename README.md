@@ -1,11 +1,3 @@
-Perfect 👌 Let’s make a complete README.md with installation instructions for both iOS and Android, plus usage examples.
-
-Here’s the final version:
-
-⸻
-
-📄 README.md
-
 # react-native-screenshot-prevent
 
 A lightweight **React Native native module** to prevent screenshots and detect screenshot/screen recording events.
@@ -15,38 +7,49 @@ A lightweight **React Native native module** to prevent screenshots and detect s
 
 ---
 
+## ✨ Features
+
+- 🚫 Prevent screenshots & screen recordings on **Android**  
+- 📸 Detect screenshots on **iOS**  
+- 🎥 Detect screen recording on **Android**  
+- 🔒 Blur sensitive content on **iOS** when backgrounded  
+- 🛠 Works with both **JavaScript** and **TypeScript**  
+
+---
+
 ## 📦 Installation
 
 ```sh
 npm install react-native-screenshot-prevent
 # or
 yarn add react-native-screenshot-prevent
-``` 
-iOS Setup
-	1.	Run pod install:
-
-```
-cd ios && pod install && cd ..
 ```
 
-	2.	Make sure your project is using Swift bridging (React Native autolinking should handle this).
-	3.	Apple does not allow blocking screenshots. On iOS, this library will:
-	•	Blur your screen when prevention is enabled
-	•	Emit events when a screenshot is taken
+### iOS Setup
 
-Android Setup
-	•	No extra setup needed.
-	•	This library uses FLAG_SECURE to:
-	•	Prevent screenshots
-	•	Block screen recording
-	•	Hide app preview in the app switcher
+1. Run pod install:
+   ```sh
+   cd ios && pod install && cd ..
+   ```
+2. Apple **does not allow blocking screenshots**. On iOS, this library will:
+   - Blur your screen when prevention is enabled  
+   - Emit events when a screenshot is taken  
 
-⸻
+### Android Setup
 
-⚡ Usage
+- No extra setup required.  
+- This library uses `FLAG_SECURE` to:
+  - Prevent screenshots  
+  - Block screen recording  
+  - Hide app preview in the app switcher  
+
+---
+
+## ⚡ Usage
+
 ### JavaScript Example
-```
 
+```js
 import ScreenshotPrevent from "react-native-screenshot-prevent";
 
 // Enable protection
@@ -64,7 +67,8 @@ ScreenshotPrevent.addRecordingListener((event) => {
 ```
 
 ### TypeScript Example
-```
+
+```tsx
 import React, { useEffect } from "react";
 import { View, Text, Alert } from "react-native";
 import ScreenshotPrevent, { ScreenshotEvent } from "react-native-screenshot-prevent";
@@ -99,44 +103,36 @@ export default function App() {
 }
 ```
 
-⸻
+---
 
-📱 Platform Behavior
+## 📱 Platform Behavior
 
-Platform	Prevent Screenshot	Detect Screenshot	Detect Recording
-Android	✅ (FLAG_SECURE)	❌	✅
-iOS	🚫 (blur overlay only)	✅	❌
+| Platform  | Prevent Screenshot | Detect Screenshot | Detect Recording |
+|-----------|-------------------|------------------|------------------|
+| **Android** | ✅ (`FLAG_SECURE`) | ❌ | ✅ |
+| **iOS**     | 🚫 (blur overlay only) | ✅ | ❌ |
 
+---
 
-⸻
+## 🛠 API
 
-🛠 API
-
+```ts
 ScreenshotPrevent.enable(): void
 ScreenshotPrevent.disable(): void
 ScreenshotPrevent.addScreenshotListener(callback): void
 ScreenshotPrevent.addRecordingListener(callback): void
 ScreenshotPrevent.removeAllListeners(): void
-
-
-⸻
-
-📌 Notes
-	•	Android: Fully blocks screenshots & screen recording.
-	•	iOS: Apple does not allow blocking screenshots — instead this library blurs the app UI and detects when screenshots are taken.
-
-⸻
-
-📜 License
-
-MIT © 2025 Your Name
+```
 
 ---
 
-✅ This file includes:  
-- Installation steps (npm/yarn, iOS pod install, Android notes)  
-- Usage (JS + TS examples)  
-- Platform behavior table  
-- API list  
+## 📌 Notes
 
-Would you like me to now **save this updated README.md into your repo folder** so you can re-download the full source with the new instructions?
+- **Android**: Fully blocks screenshots & screen recording.  
+- **iOS**: Apple does **not allow blocking screenshots** — instead this library blurs the app UI and detects when screenshots are taken.  
+
+---
+
+## 📜 License
+
+MIT © 2025 Ashok Reddy
