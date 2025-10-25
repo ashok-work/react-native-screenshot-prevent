@@ -1,0 +1,21 @@
+{
+  "name": "react-native-screenshot-prevent",
+  "version": "1.0.0",
+  "description": "React Native module to prevent screenshots (Android block, iOS blur) and detect screenshots/recordings.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "react-native",
+    "screenshot",
+    "screen-recording",
+    "privacy",
+    "secure",
+    "ios",
+    "android"
+  ],
+  "peerDependencies": {
+    "react-native": ">=0.65.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

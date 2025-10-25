@@ -1,0 +1,1 @@
+# react-native-screenshot-prevent\n\nReact Native module to prevent screenshots and detect screenshot/recording events.
