@@ -21,9 +21,10 @@ A lightweight **React Native native module** to prevent screenshots and detect s
 npm install react-native-screenshot-prevent
 # or
 yarn add react-native-screenshot-prevent
-
+``` 
 iOS Setup
 	1.	Run pod install:
+
 ```
 cd ios && pod install && cd ..
 ```
@@ -43,8 +44,8 @@ Android Setup
 ⸻
 
 ⚡ Usage
-
-JavaScript Example
+### JavaScript Example
+```
 
 import ScreenshotPrevent from "react-native-screenshot-prevent";
 
@@ -60,9 +61,10 @@ ScreenshotPrevent.addScreenshotListener(() => {
 ScreenshotPrevent.addRecordingListener((event) => {
   console.log("🎥 Recording status:", event.status);
 });
+```
 
-TypeScript Example
-
+### TypeScript Example
+```
 import React, { useEffect } from "react";
 import { View, Text, Alert } from "react-native";
 import ScreenshotPrevent, { ScreenshotEvent } from "react-native-screenshot-prevent";
@@ -95,7 +97,7 @@ export default function App() {
     </View>
   );
 }
-
+```
 
 ⸻
 
